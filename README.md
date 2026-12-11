@@ -1,15 +1,16 @@
+> [!WARNING]
+> This package has been migrated to the [TeamTomo monorepo](https://github.com/teamtomo/teamtomo).
+> It now lives at https://github.com/teamtomo/teamtomo/tree/main/packages/io/emfile.
+> Future development, bug fixes, and releases will happen there.
+> This repository is archived and no longer maintained.
+> This package is still published to and installable from the same PyPI project, but development installations should be made from the monorepo.
+
 # emfile
 
 Basic utility to read tomography data from files in `*.em` format.
 
-## Installation
 ```bash
 pip install emfile
 ```
 
-## Basic usage
-```python
-header, data = emfile.read(path, mmap=False, header_only=False)
-
-emfile.write(path, data, overwrite=True)
-```
+Please open new issues and pull requests in [teamtomo/teamtomo](https://github.com/teamtomo/teamtomo).
